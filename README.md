@@ -32,7 +32,7 @@ The repository includes a browser-based reader in [`index.html`](./index.html). 
 ## Features
 
 - Book-style Markdown reader
-- Collapsible `Overview`, `ML`, and `Graph ML` sections
+- Collapsible `Overview`, `ML`, `Graph ML`, `Generative Models`, `Reinforcement Learning`, `Distributed ML`, and `LLM Math` sections
 - Expanded notes selected by default
 - Base, expanded, and all-note views
 - Searchable chapter sidebar
@@ -76,6 +76,11 @@ Opening `index.html` directly from the filesystem may block Markdown loading in 
 |   |-- 001-graph-neural-networks/
 |   |-- 002-node-edge-graph-level-features-predictions/
 |   `-- ...
+|-- llm-explained/        (mirrored sub-site, MIT, see NOTICE.md)
+|-- llm-math/
+|   |-- README.md
+|   |-- 001-tokenization-bpe/
+|   `-- ... (20 chapters)
 `-- scripts/
 ```
 
@@ -126,6 +131,18 @@ The base note is concise. The expanded note is more detailed and may include equ
 - GNN limitations
 - Scaling GNNs
 - Graph pretraining
+
+### LLM Math
+
+Own-words study notes on the formulas behind large language models, in 20 chapters: tokenization and BPE, embeddings, positional encodings (sinusoidal, RoPE, ALiBi), attention, normalization, MLP blocks, residuals, loss and perplexity, backpropagation, Adam/AdamW, learning-rate schedules, scaling laws, KV cache, sampling, quantization, LoRA, RLHF/PPO/GRPO, DPO, mixture of experts, and speculative decoding.
+
+The structure follows the free guide at [avidlive.ai/llm-math](https://avidlive.ai/llm-math). These notes are written independently; read the original for its interactive demos and runnable code. Each chapter has a single note with formulas, usage table, runnable NumPy code and sources (no separate expanded version).
+
+## Sub-sites
+
+### LLM Explained (`llm-explained/`)
+
+An unmodified mirror of [LLM Explained](https://llm-explained-lovat.vercel.app/) by Aman Anand Rai ([source](https://github.com/amananandrai/llm-explained)), an interactive scroll-driven course with 42 modules and an architecture atlas. It is MIT licensed; the original `LICENSE` is kept in the folder and attribution is in [`llm-explained/NOTICE.md`](./llm-explained/NOTICE.md). Once deployed it is served at `/llm-explained/`.
 
 ## Adding Notes
 

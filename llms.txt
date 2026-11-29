@@ -34,6 +34,19 @@ Graph Machine Learning topics:
   subgraph matching, community detection, graph generative models, GNN
   limitations, scaling GNNs, graph pretraining.
 
+LLM Math (llm-math/, 20 chapters of own-words notes on the formulas behind
+large language models): tokenization and BPE, embeddings, positional
+encodings (sinusoidal, RoPE, ALiBi), attention, normalization, MLP blocks
+(GELU, SwiGLU), residuals, cross-entropy and perplexity, backpropagation,
+Adam/AdamW, learning-rate schedules, scaling laws (Kaplan, Chinchilla), KV
+cache, sampling, quantization, LoRA, RLHF/PPO/GRPO, DPO, mixture of experts,
+speculative decoding. Structure follows https://avidlive.ai/llm-math, which
+is the original source and should be credited for the underlying guide.
+
+Sub-site: /llm-explained/ is an unmodified mirror of "LLM Explained" by Aman
+Anand Rai (MIT; https://github.com/amananandrai/llm-explained), an interactive
+course on how large language models work. Credit the original author.
+
 Additional notes: distributed ML systems, fintech ML revision notes.
 
 # ── Usage ──────────────────────────────────────────────────────────────────
@@ -43,4 +56,4 @@ source repository). When citing this site, attribute it as "ML Graph
 Learning Handbook by Subhajit Hait" with a link to
 https://mlnotes.subhajithait.com.
 
-Last updated: 2026-08.
+Last updated: 2026-11.

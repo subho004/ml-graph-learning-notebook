@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ML Graph Learning Handbook — Machine Learning &amp; Graph ML Notes</title>
-  <meta name="description" content="A free, searchable book-style reader for Machine Learning and Graph Machine Learning notes: regression, trees, ensembles, neural networks, transformers, GNNs, node embeddings, message passing, and more.">
-  <meta name="keywords" content="machine learning notes, graph machine learning, graph neural networks, GNN, deep learning, transformers, node embeddings, message passing, ML handbook, study notes">
+  <meta name="description" content="A free, searchable book-style reader for Machine Learning and Graph Machine Learning notes: regression, trees, ensembles, neural networks, transformers, GNNs, node embeddings, message passing, LLM math, and an interactive LLM course.">
+  <meta name="keywords" content="machine learning notes, graph machine learning, graph neural networks, GNN, deep learning, transformers, node embeddings, message passing, ML handbook, study notes, LLM math, attention, RoPE, KV cache, LoRA, RLHF, DPO, LLM explained">
   <meta name="author" content="Subhajit Hait">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://mlnotes.subhajithait.com/">
@@ -19,7 +19,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ML Graph Learning Handbook">
   <meta property="og:title" content="ML Graph Learning Handbook — Machine Learning &amp; Graph ML Notes">
-  <meta property="og:description" content="A free, searchable book-style reader for Machine Learning and Graph Machine Learning notes: regression, trees, ensembles, neural networks, transformers, GNNs, node embeddings, message passing, and more.">
+  <meta property="og:description" content="A free, searchable book-style reader for Machine Learning and Graph Machine Learning notes: regression, trees, ensembles, neural networks, transformers, GNNs, node embeddings, message passing, LLM math, and an interactive LLM course.">
   <meta property="og:url" content="https://mlnotes.subhajithait.com/">
   <meta property="og:image" content="https://mlnotes.subhajithait.com/assets/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -282,6 +282,13 @@
     .stats { display: flex; gap: 14px; color: var(--muted); font-size: 12px; flex-wrap: wrap; }
     .stat { padding: 0; border: 0; background: none; }
     .stat strong { display: block; color: var(--ink); font-size: 16px; line-height: 1.2; letter-spacing: -0.02em; }
+    .subsites { padding: 4px 12px 2px; }
+    .subsites-label { display: block; padding: 0 10px; min-height: 28px; line-height: 28px; color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; }
+    .subsite-link { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-soft); color: var(--ink); text-decoration: none; }
+    .subsite-link:hover { border-color: var(--accent); background: var(--accent-soft); }
+    .subsite-link strong { display: block; font-size: 14px; line-height: 1.3; }
+    .subsite-link small { display: block; margin-top: 2px; color: var(--muted); font-size: 12px; line-height: 1.35; }
+    .subsite-link svg { width: 16px; height: 16px; color: var(--accent); }
     .chapters { padding: 4px 12px 40px; }
     .section { margin: 4px 0 10px; }
     .section-toggle {
@@ -489,6 +496,7 @@
     <div class="spacer"></div>
     <a class="author" id="sourceLink" href="https://github.com/subho004/ml-graph-learning-notebook" target="_blank" rel="noopener" title="Reference repository on GitHub"><span>Repo</span>GitHub</a>
     <a class="author" href="https://www.subhajithait.com/" target="_blank" rel="noopener" title="Author's website"><span>Author</span>subhajithait.com</a>
+    <a class="author" href="./llm-explained/" title="Interactive LLM course"><span>Course</span>LLM Explained</a>
     <label class="search">
       <i data-lucide="search"></i>
       <input id="searchInput" type="search" placeholder="Search chapters" autocomplete="off" aria-label="Search chapters">
@@ -507,6 +515,13 @@
           <button type="button" data-variant="all">All</button>
         </div>
         <div class="stats" id="stats"></div>
+      </div>
+      <div class="subsites">
+        <span class="subsites-label">Sub-sites</span>
+        <a class="subsite-link" href="./llm-explained/" title="Open the LLM Explained interactive course">
+          <span><strong>LLM Explained</strong><small>Interactive course: 42 modules and an architecture atlas</small></span>
+          <i data-lucide="arrow-up-right"></i>
+        </a>
       </div>
       <nav class="chapters" id="chapters" aria-label="Chapters"></nav>
     </aside>
@@ -694,7 +709,28 @@
       "reinforcement-learning/002-rlhf-reinforcement-learning-from-human-feedback/002-rlhf-reinforcement-learning-from-human-feedback-expanded.md",
       "reinforcement-learning/002-rlhf-reinforcement-learning-from-human-feedback/002-rlhf-reinforcement-learning-from-human-feedback.md",
       "distributed-ml/001-federated-learning/001-federated-learning-expanded.md",
-      "distributed-ml/001-federated-learning/001-federated-learning.md"
+      "distributed-ml/001-federated-learning/001-federated-learning.md",
+      "llm-math/001-tokenization-bpe/001-tokenization-bpe.md",
+      "llm-math/002-embeddings/002-embeddings.md",
+      "llm-math/003-positional-encodings/003-positional-encodings.md",
+      "llm-math/004-attention/004-attention.md",
+      "llm-math/005-normalization/005-normalization.md",
+      "llm-math/006-mlp-block/006-mlp-block.md",
+      "llm-math/007-residuals-full-block/007-residuals-full-block.md",
+      "llm-math/008-output-loss-perplexity/008-output-loss-perplexity.md",
+      "llm-math/009-backpropagation/009-backpropagation.md",
+      "llm-math/010-optimizers-adam-adamw/010-optimizers-adam-adamw.md",
+      "llm-math/011-learning-rate-schedules/011-learning-rate-schedules.md",
+      "llm-math/012-scaling-laws/012-scaling-laws.md",
+      "llm-math/013-inference-kv-cache/013-inference-kv-cache.md",
+      "llm-math/014-sampling/014-sampling.md",
+      "llm-math/015-quantization/015-quantization.md",
+      "llm-math/016-lora/016-lora.md",
+      "llm-math/017-rlhf-reward-ppo/017-rlhf-reward-ppo.md",
+      "llm-math/018-dpo/018-dpo.md",
+      "llm-math/019-mixture-of-experts/019-mixture-of-experts.md",
+      "llm-math/020-speculative-decoding/020-speculative-decoding.md",
+      "llm-math/README.md"
     ];
 
     const state = {
@@ -762,7 +798,8 @@
             || path.startsWith('graph-ml/')
             || path.startsWith('generative-models/')
             || path.startsWith('reinforcement-learning/')
-            || path.startsWith('distributed-ml/'))
+            || path.startsWith('distributed-ml/')
+            || path.startsWith('llm-math/'))
           .sort(sortPaths);
         return files.length ? files : FALLBACK_FILES;
       } catch (error) {
@@ -802,7 +839,8 @@
       'graph-ml': { name: 'Graph ML', order: 2 },
       'generative-models': { name: 'Generative Models', order: 3 },
       'reinforcement-learning': { name: 'Reinforcement Learning', order: 4 },
-      'distributed-ml': { name: 'Distributed ML', order: 5 }
+      'distributed-ml': { name: 'Distributed ML', order: 5 },
+      'llm-math': { name: 'LLM Math', order: 6 }
     };
 
     function recordFromPath(path) {
@@ -817,7 +855,7 @@
       const folder = parts.length > 1 ? parts[1] : fileSlug;
       const numberMatch = folder.match(/^(\d+)/);
       const number = numberMatch ? Number(numberMatch[1]) : 0;
-      const title = path === 'ML Notes.md' ? 'Complete ML Notes' : titleFromSlug(folder);
+      const title = path === 'ML Notes.md' ? 'Complete ML Notes' : path === 'llm-math/README.md' ? 'LLM Math Overview' : titleFromSlug(folder);
       return {
         path,
         section,
@@ -841,7 +879,7 @@
     function applyFilters() {
       const query = state.query.trim().toLowerCase();
       state.filtered = state.records.filter((record) => {
-        const variantMatches = state.variant === 'all' || record.variant === state.variant || record.section === 'Overview';
+        const variantMatches = state.variant === 'all' || record.variant === state.variant || record.section === 'Overview' || record.section === 'LLM Math';
         const queryMatches = !query || record.searchable.includes(query);
         return variantMatches && queryMatches;
       });
@@ -850,7 +888,7 @@
     }
 
     function renderStats() {
-      const sectionOrder = ['ML', 'Graph ML', 'Generative Models', 'Reinforcement Learning', 'Distributed ML'];
+      const sectionOrder = ['ML', 'Graph ML', 'Generative Models', 'Reinforcement Learning', 'Distributed ML', 'LLM Math'];
       const counts = sectionOrder
         .map((name) => ({ name, count: state.records.filter((record) => record.section === name && record.variant === 'base').length }))
         .filter((entry) => entry.count > 0);
